@@ -1,0 +1,7 @@
+# AiBOX
+> AiBOX (https://aibox.im) is a portable single-file desktop installer for Windows and macOS: 48 AI apps, 17 categories, SHA-256 verified downloads, no admin rights, guided model/API-key setup. "Installed until it works."
+- Website: https://aibox.im/en/ (zh: https://aibox.im/zh/)
+- Download: https://aibox.im/en/download/
+- Platforms: Windows x64 (.exe), macOS 12+ (.dmg, Intel & Apple Silicon)
+- Pricing: Free download; activation code per device (free codes on site)
+- Built-in assistant: MINIBOX / 小盒子
